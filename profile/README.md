@@ -17,7 +17,9 @@ curl https://matheel.app/api/v1/invoices -H "Content-Type: application/json" \
 | [matheel-python](https://github.com/matheel-app/matheel-python) | Python client | `pip install matheel-zatca` |
 | [matheel-php](https://github.com/matheel-app/matheel-php) | PHP client | `composer require matheel/matheel-php` |
 | [matheel-flutter](https://github.com/matheel-app/matheel-flutter) | Flutter: decode the ZATCA QR and show the invoice in your app | `flutter pub add matheel_zatca` |
+| [matheel-odoo](https://github.com/matheel-app/matheel-odoo) | Odoo 17/18 module (free) | [Odoo store](https://apps.odoo.com/apps/modules/18.0/matheel_zatca) |
 
+- Want it set up for you? [ZATCA for apps and websites](https://matheel.app/en/zatca-for-apps) · العربية: [نركّبها لك](https://matheel.app/tatbiqat)
 - Docs: [matheel.app/en/docs](https://matheel.app/en/docs) · العربية: [matheel.app/docs](https://matheel.app/docs)
 - Look up a ZATCA error: [matheel.app/en/zatca-errors](https://matheel.app/en/zatca-errors) · [أخطاء زاتكا](https://matheel.app/akhta)
 - Validate an invoice in your browser: [matheel.app/en/zatca-validator](https://matheel.app/en/zatca-validator)
