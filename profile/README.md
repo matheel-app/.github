@@ -1,7 +1,7 @@
 # Matheel · ماثل
 
 **ZATCA Phase 2 e-invoicing for Saudi Arabia in one API call.** Matheel signs the invoice (UBL 2.1, XAdES, QR), files it
-with ZATCA (clearance or reporting) and returns ZATCA's answer, the legal XML and a bilingual PDF/A-3. It stores nothing.
+with ZATCA (clearance or reporting) and returns ZATCA's answer, the legal XML and a bilingual PDF/A-3. It keeps no invoice archive.
 
 ```bash
 # Try it now: the developer sandbox needs no key
